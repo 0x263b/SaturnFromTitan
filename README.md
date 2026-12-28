@@ -87,3 +87,7 @@ The artwork is in `app/src/main/assets`:
 ## Release builds
 
 Release builds are currently signed with the debug key, which is fine for testing on your own device. Before publishing to an app store, [set up your own signing key](https://developer.android.com/studio/publish/app-signing) and keep it out of the repository.
+
+## License
+
+Released under the [MIT License](LICENSE).
