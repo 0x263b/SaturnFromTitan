@@ -8,7 +8,7 @@ The Kotlin code is in `app/src/main/kotlin`. `Terrain.java` stays in Java on pur
 - `app/src/main/assets/scene.frag`: sky, Saturn, clouds, mist and mountain coloring.
 - `Terrain.java`: sculpts the mountains on the phone. `peaks()` and `ledge()` decide where they stand for each random seed.
 - `TerrainBuilder.kt`, `TerrainStore.kt`: run it across several cores, show a quick draft first, and save the last few results.
-- `app/src/main/assets/post.frag`, `canvas.png`: the paint softness and canvas texture laid over the finished picture.
+- `app/src/main/assets/post.frag`, `grain.png`: the paint softness and noise texture laid over the finished picture.
 - `app/src/main/assets/terrain.bin`: the original mountains, ready-made. If you change `Terrain.java`, this file still holds the old shapes for seed 0 with all sliders in the middle.
 - `PageTracker.kt`: follows home-screen swipes for the parallax, with a fallback for launchers that don't report them.
 - `TiltTracker.kt`: turns the motion sensor into the subtle tilt parallax.

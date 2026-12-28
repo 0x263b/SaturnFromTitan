@@ -179,7 +179,7 @@ class SettingsActivity : Activity(), SurfaceHolder.Callback {
             slider(R.string.lake, Prefs.LAKE)
         }
         tab(R.string.tab_effects) {
-            slider(R.string.weave, Prefs.WEAVE)
+            slider(R.string.grain, Prefs.GRAIN)
             slider(R.string.soft, Prefs.SOFT)
             slider(R.string.parallax, Prefs.PARALLAX)
             slider(R.string.lean, Prefs.LEAN)

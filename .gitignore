@@ -1,4 +1,59 @@
-.gradle/
-build/
-local.properties
+# Built application files
+*.apk
+*.aab
+*. ap_
+*.dex
+*.class
+*.war
+*.ear
+
+# Native libraries / NDK / CMake
+*.so
+.cxx/
+.externalNativeBuild/
+
+# Android Studio / IntelliJ IDEA
+*.iml
 .idea/
+.navigation/
+captures/
+*.hprof
+local.properties
+
+# Gradle
+.gradle/
+.kotlin/
+build/
+**/build/
+!**/src/**/build/
+
+# Signing & secrets (keep keystores/credentials out of git)
+*.jks
+*.keystore
+*.p12
+*.key
+keystore.properties
+google-services.json
+GoogleService-Info.plist
+
+# Kotlin / Java / Maven / Log files
+*.log
+hs_err_pid*
+replay_pid*
+
+# OS-generated files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Navigation Editor temporary files
+.Navigation/
+
+# Android Studio Arctic Fox / newer cache & backups
+*.orig
+*.bak
+*.swp
+*~

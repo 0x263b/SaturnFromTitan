@@ -197,7 +197,7 @@ internal class SceneThread(context: Context) :
         target.snow = percent(Prefs.SNOW)
         target.clouds = percent(Prefs.CLOUDS)
         target.soft = percent(Prefs.SOFT)
-        target.weave = percent(Prefs.WEAVE)
+        target.grain = percent(Prefs.GRAIN)
         cloudSpeed = strength(Prefs.SPEED)
         parallaxTarget = strength(Prefs.PARALLAX)
         leanStrength = strength(Prefs.LEAN)
@@ -217,7 +217,7 @@ internal class SceneThread(context: Context) :
         look.clouds = toward(look.clouds, target.clouds)
         look.snow = toward(look.snow, target.snow)
         look.soft = toward(look.soft, target.soft)
-        look.weave = toward(look.weave, target.weave)
+        look.grain = toward(look.grain, target.grain)
         parallax = toward(parallax, parallaxTarget)
 
         val apart = (turnTarget - turnDegrees) % 360f

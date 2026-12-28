@@ -16,7 +16,7 @@
     <string name="tab_mountains">Mountains</string>
     <string name="tab_effects">Effects</string>
     <string name="soft">Paint softness</string>
-    <string name="weave">Canvas texture</string>
+    <string name="grain">Noise texture</string>
     <string name="lean">Tilt parallax</string>
     <string name="parallax">Swipe parallax</string>
     <string name="randomize">Randomize mountains</string>

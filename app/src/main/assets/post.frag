@@ -3,12 +3,12 @@ precision highp float;
 #else
 precision mediump float;
 #endif
-// Last step: turns the finished picture into something closer to paint on canvas.
+// Last step: turns the finished picture into something closer to a painting: soft dabs of color under an even grain.
 uniform vec2  u_screen;   // output size in pixels
 uniform float u_soft;     // 0 = untouched, 1 = broad dabs of paint
-uniform float u_weave;    // 0 = smooth, 1 = coarse, obvious canvas
+uniform float u_grain;    // 0 = clean, 1 = strong noise
 uniform sampler2D u_pic;
-uniform sampler2D u_canvas;
+uniform sampler2D u_noise; // grain.png, tiled and fixed to the screen
 
 vec4 dab(vec2 uv, vec2 a, vec2 b){
   // Mean colour of one corner of the brush, and how much it varies.
@@ -39,14 +39,12 @@ void main(){
     c += max(pic - c, 0.0) * 0.45;               // keep the stars and brightest glints
   }
 
-  float weave = u_weave * (0.25 + 0.60 * u_weave); // gentle through the lower half of the slider
-  if (weave > 0.002) {
-    float t = texture2D(u_canvas, gl_FragCoord.xy / (340.0 * unit)).r - 0.5;
+  float grain = u_grain * (0.25 + 0.60 * u_grain); // gentle through the lower half of the slider
+  if (grain > 0.002) {
+    float n = texture2D(u_noise, gl_FragCoord.xy / (512.0 * unit)).r - 0.5;
     float light = dot(c, vec3(0.30, 0.59, 0.11));
-    c *= 1.0 + t * weave * mix(1.15, 0.75, light);
-    c += t * weave * 0.075;                    // so the weave also shows in the dark sky
-    c = mix(c, vec3(dot(c, vec3(0.333))), 0.10 * weave); // paint is a touch less vivid than a screen
-    c = c * (1.0 - 0.07 * weave) + 0.028 * weave;
+    c *= 1.0 + n * grain * mix(1.25, 0.80, light);
+    c += n * grain * 0.080;                    // so the grain also shows in the dark sky
   }
   gl_FragColor = vec4(clamp(c, 0.0, 1.0), 1.0);
 }

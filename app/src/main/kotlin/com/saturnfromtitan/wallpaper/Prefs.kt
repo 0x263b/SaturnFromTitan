@@ -23,7 +23,7 @@ internal object Prefs {
     const val LAKE = "lake"
     const val SNOW = "snow"
 
-    const val WEAVE = "weave"
+    const val GRAIN = "grain"
     const val SOFT = "soft"
     const val PARALLAX = "parallax"
     const val LEAN = "lean"
@@ -35,7 +35,7 @@ internal object Prefs {
         SCHEME to 0, TINT to 0,
         DISTANCE to 55, HEIGHT to 50, TURN to 22, TILT to 18,
         SEED to 0, PEAKS to 50, RUGGED to 50, LEDGE to 50, LAKE to 50, SNOW to 50,
-        WEAVE to 50, SOFT to 50, PARALLAX to 50, LEAN to 50, CLOUDS to 50, SPEED to 50,
+        GRAIN to 50, SOFT to 50, PARALLAX to 50, LEAN to 50, CLOUDS to 50, SPEED to 50,
     )
 
     fun open(context: Context): SharedPreferences =

@@ -33,7 +33,7 @@ internal class Look {
     var hue = 0f
     var white = 0f
     var soft = 0f
-    var weave = 0f
+    var grain = 0f
     val palette = FloatArray(24)
 }
 
@@ -105,7 +105,7 @@ internal class SceneRenderer(private val assets: AssetManager, private val store
         GLES20.glUseProgram(post.id)
         GLES20.glUniform2f(post["u_screen"], width.toFloat(), height.toFloat())
         GLES20.glUniform1f(post["u_soft"], look.soft)
-        GLES20.glUniform1f(post["u_weave"], look.weave)
+        GLES20.glUniform1f(post["u_grain"], look.grain)
         GLES20.glBindTexture(GLES20.GL_TEXTURE_2D, bufferTexture)
         GLES20.glDrawArrays(GLES20.GL_TRIANGLES, 0, 3)
         checkEgl(EGL14.eglSwapBuffers(display, surface), "eglSwapBuffers")
@@ -178,13 +178,13 @@ internal class SceneRenderer(private val assets: AssetManager, private val store
     }
 
     private fun createPrograms() {
-        // Unit 0 is kept for the frame buffer; the scene's own images live on units 1-4, the canvas on 5.
+        // Unit 0 is kept for the frame buffer; the scene's own images live on units 1-4, the grain on 5.
         val post = Program(readText("post.frag"))
         GLES20.glUseProgram(post.id)
         GLES20.glUniform1i(post["u_pic"], 0)
-        GLES20.glUniform1i(post["u_canvas"], 5)
+        GLES20.glUniform1i(post["u_noise"], 5)
         GLES20.glActiveTexture(GLES20.GL_TEXTURE5)
-        loadTile("canvas.png")
+        loadTile("grain.png")
 
         val scene = Program(readText("scene.frag"))
         GLES20.glUseProgram(scene.id)
