@@ -10,6 +10,7 @@ The Kotlin code is in `app/src/main/kotlin`. `Terrain.java` stays in Java on pur
 - `TerrainBuilder.kt`, `TerrainStore.kt`: run it across several cores, show a quick draft first, and save the last few results.
 - `app/src/main/assets/post.frag`, `grain.png`: the paint softness and noise texture laid over the finished picture.
 - `app/src/main/assets/terrain.bin`: the original mountains, ready-made. If you change `Terrain.java`, this file still holds the old shapes for seed 0 with all sliders in the middle.
+- `app/src/main/res/mipmap-*`, `drawable/ic_launcher_monochrome.xml`: the app icon, in background, foreground and one-color layers.
 - `PageTracker.kt`: follows home-screen swipes for the parallax, with a fallback for launchers that don't report them.
 - `TiltTracker.kt`: turns the motion sensor into the subtle tilt parallax.
 - `SettingsActivity.kt`: the control screen. `TitanWallpaper.kt`: the wallpaper itself. `SceneThread.kt`: animation and frame rate.
