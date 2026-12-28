@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Saturn as seen from Titan</string>
+    <string name="description">Saturn above snow-covered mountains, with drifting clouds.</string>
+    <string name="scheme">Color scheme</string>
+    <string name="tint">Color tint</string>
+    <string name="distance">Planet distance</string>
+    <string name="height">Planet height</string>
+    <string name="turn">Planet rotation</string>
+    <string name="tilt">Ring tilt</string>
+    <string name="drag_hint">Drag across the sky to turn the planet. Drag up or down to tilt its rings.</string>
+    <string name="cloud_cover">Cloud cover</string>
+    <string name="cloud_speed">Cloud speed</string>
+    <string name="tab_color">Color</string>
+    <string name="tab_planet">Planet</string>
+    <string name="tab_mountains">Mountains</string>
+    <string name="tab_effects">Effects</string>
+    <string name="soft">Paint softness</string>
+    <string name="weave">Canvas texture</string>
+    <string name="lean">Tilt parallax</string>
+    <string name="parallax">Swipe parallax</string>
+    <string name="randomize">Randomize mountains</string>
+    <string name="previous">Previous</string>
+    <string name="shaping">Shaping the mountains…</string>
+    <string name="peaks">Mountain height</string>
+    <string name="rugged">Ruggedness</string>
+    <string name="ledge">Foreground height</string>
+    <string name="lake">Lake size</string>
+    <string name="snow">Snow cover</string>
+    <string name="hide">Hide controls</string>
+    <string name="show">Show controls</string>
+    <string name="reset">Reset</string>
+    <string name="set_wallpaper">Set wallpaper</string>
+    <string name="unsupported">This device doesn\'t support live wallpapers.</string>
+</resources>

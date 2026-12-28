@@ -1,0 +1,11 @@
+{
+  "order": ["skyTop", "skyMid", "horizon", "cloudLit", "cloudShade", "sun", "shadow", "rock"],
+  "schemes": [
+    {"name": "Deep Blue",    "colors": ["#030916", "#0F3566", "#6FA3C4", "#E9EDF0", "#33557F", "#FFE9CC", "#3C5F96", "#A8684A"]},
+    {"name": "Titan Haze",   "colors": ["#1A0D06", "#8A4A14", "#F0B45A", "#FFE2A6", "#8C4E22", "#FFD79A", "#7A4A34", "#8A5232"]},
+    {"name": "Emerald",      "colors": ["#02110F", "#0C4A48", "#7CC2A0", "#EAF3C4", "#1F5F5C", "#FFF1B4", "#2C6E70", "#7E6350"]},
+    {"name": "Violet Dusk",  "colors": ["#0A0620", "#43286E", "#F09A88", "#FFD3BE", "#5B3A7C", "#FFCFA8", "#5C4A94", "#86506A"]},
+    {"name": "Crimson",      "planetWhite": 1, "colors": ["#241C18", "#B02A10", "#CC3414", "#E8542A", "#2A1512", "#FFF3E6", "#5F82B8", "#83401E"]},
+    {"name": "Moonlit",      "colors": ["#040507", "#1C232D", "#7F8C9A", "#E4E9EE", "#3A444F", "#F4F6FA", "#4A5563", "#6E6A68"]}
+  ]
+}
